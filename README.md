@@ -46,13 +46,11 @@ cp config.example.json config.json
 本项目完全可以使用**本地部署大模型**独立完成，无需依赖云端 API。
 
 <p align="center">
-  <a href="https://lazycat.cloud/" target="_blank">
-    <img src="assets/thor-t5000.webp" width="640" alt="懒猫微服 雷神索尔 T5000（AI 算力舱）" />
-  </a>
+  <img src="assets/thor-t5000.webp" width="640" alt="懒猫微服 雷神索尔 T5000（AI 算力舱）" />
 </p>
 
 <p align="center">
-  <b>懒猫微服 雷神索尔 T5000（LazyCat AI 算力舱）</b> · <a href="https://lazycat.cloud/">官方网站 lazycat.cloud</a>
+  <b>懒猫微服 雷神索尔 T5000（LazyCat AI 算力舱）</b>
 </p>
 
 | 项 | 实测表现 |
