@@ -41,6 +41,24 @@ cp config.example.json config.json
 
 ---
 
-## 本地大模型开发实践
+## 本地大模型开发实践：懒猫微服 雷神索尔 T5000
 
-本项目完全可以使用**本地部署大模型**独立完成。作者在**懒猫微服雷神索尔 T5000（LazyCat MicroServer Thor T5000）**上部署 **千问 35B-A3B（Qwen 35B-A3B，未量化版本）**，跑出了高达 **277 token/s 的 Decode 速度** 与 **超 6000 token/s 的 Prefill 速度**，仅用 **30 分钟**便完成了全部关键 API 分析与项目工程实现。
+本项目完全可以使用**本地部署大模型**独立完成，无需依赖云端 API。
+
+<p align="center">
+  <a href="https://lazycat.cloud/" target="_blank">
+    <img src="https://dl.lazycat.cloud/official_site/assets/cn/imgs/home_page/ai_pod/screen1/mobile/mobile1.webp" width="420" alt="懒猫微服 雷神索尔 T5000（AI 算力舱）" />
+  </a>
+</p>
+
+<p align="center">
+  <b>懒猫微服 雷神索尔 T5000（LazyCat AI 算力舱）</b> · <a href="https://lazycat.cloud/">官方网站 lazycat.cloud</a>
+</p>
+
+| 项 | 实测表现 |
+| --- | --- |
+| **硬件平台** | 懒猫微服 雷神索尔 T5000（NVIDIA Jetson Thor T5000 / 128GB 统一显存 / 2070T FP4 算力） |
+| **本地模型** | 千问 35B-A3B（Qwen 35B-A3B，**未量化版本**） |
+| **Decode 速度** | 高达 **277 token/s** |
+| **Prefill 速度** | 超过 **6000 token/s** |
+| **开发耗时** | **30 分钟**内完成所有关键 API 逆向梳理与 Go 项目全量实现 |
