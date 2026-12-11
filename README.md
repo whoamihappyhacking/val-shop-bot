@@ -47,7 +47,7 @@ cp config.example.json config.json
 
 <p align="center">
   <a href="https://lazycat.cloud/" target="_blank">
-    <img src="https://dl.lazycat.cloud/official_site/assets/cn/imgs/home_page/ai_pod/screen1/mobile/mobile1.webp" width="420" alt="懒猫微服 雷神索尔 T5000（AI 算力舱）" />
+    <img src="assets/thor-t5000.webp" width="380" alt="懒猫微服 雷神索尔 T5000（AI 算力舱）" />
   </a>
 </p>
 
