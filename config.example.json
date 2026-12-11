@@ -1,0 +1,7 @@
+{
+  "listen_addr": ":8080",
+  "credentials_file": "credentials.json",
+  "refresh_times_cst": ["05:05", "08:05"],
+  "poll_interval_minutes": 0,
+  "webhook_url": ""
+}
